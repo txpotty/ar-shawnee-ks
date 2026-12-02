@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antsrodentsshawnee.com/sitemap.xml
